@@ -17,4 +17,4 @@ I am an AIML enthusiast and DSA learner, passionate about building real-world pr
 - AIML projects  
 
 📫 Connect with me:
-- LinkedIn: (add your link)
+- LinkedIn: (www.linkedin.com/in/mayuresh-gundawar-03591336a)
